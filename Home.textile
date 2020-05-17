@@ -12,5 +12,3 @@ Firebase configuration has been changed in order to protect the data securely. N
 }
 
 The structure of the database divided into the following: three main children "cKeys", "patients", and "doctors". The “cKeys” child will store the messages from chats. The “patients” child will store the patient’s personal information, medical information, his/her notes and prescription, and his/her doctors. The “doctors” child will store the doctor’s personal information, his/her notes and prescription to the respective patient, and his/her patients. The three children's models are down below.
-
-!https://drive.google.com/drive/u/0/folders/1M9od0h_g8mCeaz7fpY3XYOoMYbYj-C31(cKeys Model)!
